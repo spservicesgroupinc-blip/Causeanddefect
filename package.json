@@ -1,0 +1,25 @@
+{
+  "name": "cause-and-defect",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node src/build.mjs",
+    "start": "node src/server.mjs",
+    "dev": "npm run build && npm start",
+    "test": "node src/test.mjs",
+    "check:dist": "node src/check-dist.mjs",
+    "lint": "node src/test.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.3.2",
+    "@fontsource-variable/newsreader": "^5.3.1",
+    "@fontsource/jetbrains-mono": "^5.3.1",
+    "@fontsource/newsreader": "^5.3.1",
+    "@napi-rs/canvas": "^1.2.1",
+    "lucide-static": "^1.94.0"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}

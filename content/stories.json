@@ -1,0 +1,688 @@
+[
+  {
+    "section": "local",
+    "image": "fort-wayne.webp",
+    "alt": "A frowning newcomer wearing a smiley-face pin stands under an umbrella beside the Fort Wayne skyline.",
+    "chain": "06",
+    "preview": false,
+    "receiptsTitle": "The Receipts",
+    "slug": "fort-wayne-remote-workers",
+    "headline": "Northeast Indiana Gets $125 Million. Fort Wayne Throws In 186 Cloudy Days.",
+    "highlight": "$125 Million",
+    "deck": "The relocation package includes an invitation to Meet Me at 5:05. At 5:06, everybody leaves to pick up their kids.",
+    "cause": "$95 million in READI grants plus a $30 million regional plan",
+    "defect": "A new resident still has to find somebody to help move a couch",
+    "causeLabel": "$125M",
+    "defectLabel": "186 cloudy days",
+    "paragraphs": [
+      "Welcome to Fort Wayne. You can afford a house here, which is great, because you’re going to be spending a shitload of time in it.",
+      "Allen County posted eight straight years of positive domestic migration through 2024. Somewhere on Coldwater Road, a man from Oregon is still holding two fingers off his steering wheel, waiting for somebody to wave back.",
+      "## The welcome package",
+      "Northeast Indiana landed **$50 million** in the first round of READI grants, **$45 million** in the second, and a separate **$30 million** for a regional plan. That money covers things like housing and workforce development. Nobody spent $125 million getting Greg from Portland to move here.",
+      "Greg got a month of family membership at the Fort Wayne Museum of Art and an invitation to *Meet Me at 5:05*. Those are actual relocation perks.",
+      "Greg is self-employed. He moved halfway across the country to escape networking events.",
+      "## Mostly cloudy with a chance of Euchre",
+      "Move.org lists **186 cloudy days** a year. In a 2025 survey of Allen County adults ages 20 to 40, just 21% rated openness highly. Asked how many close friends lived in their community, 39% said a few. Another 16% said none.",
+      "That’s 55% with a thin local bench on the day a sectional arrives.",
+      "Greg finally got invited to play Euchre. He’s the fourth.",
+      "Nobody tell him what happened to the third."
+    ],
+    "sources": [
+      {
+        "title": "Northeast Indiana’s two READI awards",
+        "url": "https://neindiana.com/blog/northeast-indiana-rda-update/",
+        "note": "The region received $50 million in 2021 and $45 million in 2024.",
+        "update": {
+          "title": "Indiana’s separate $30 million regional plan",
+          "url": "https://www.in.gov/sba/files/April-2024-State-Budget-Committee-Agenda.pdf#page=4"
+        }
+      },
+      {
+        "title": "Greater Fort Wayne Inc. migration figures",
+        "url": "https://www.greaterfortwayneinc.com/news/domestic-migration-2025/",
+        "note": "The eight-year run refers to net domestic migration in Allen County through 2024."
+      },
+      {
+        "title": "MakeMyMove relocation benefits",
+        "url": "https://www.makemymove.com/get-paid/northeast-indiana",
+        "note": "The program lists the museum membership and the networking invitation. Greg is fictional."
+      },
+      {
+        "title": "Move.org’s cloud cover table",
+        "url": "https://www.move.org/gloomiest-cities-in-the-us/",
+        "note": "Fort Wayne’s row lists 186 cloudy days."
+      },
+      {
+        "title": "2025 Soul of the Community report",
+        "url": "https://assets.ylni.org/media/YLNI-CFGFW_Soul-of-the-Community-Report_2025_web_single.pdf?v=1760370097",
+        "note": "SurveyUSA interviewed 413 Allen County residents ages 20 to 40. See pages 8 and 20 for openness and friendships."
+      }
+    ]
+  },
+  {
+    "section": "family",
+    "image": "court.webp",
+    "alt": "A judge’s gavel over stacks of money beside a red printed brushstroke.",
+    "chain": "12",
+    "receiptsTitle": "THE RECEIPTS",
+    "slug": "title-iv-d-federal-match",
+    "leadTeaser": "The lawyers buy lake houses. The states cash their federal matching checks.",
+    "headline": "Federal Government Pays States to Cut Welfare Spending; Accidentally Builds a Multi-Billion-Dollar Machine That Evicts Dads",
+    "cause": "1975 Title IV-D Federal Matching Funds",
+    "defect": "Minimum Overnights, Weaponized Divorce & a Booming Lawyer Economy",
+    "causeLabel": "1975 Title IV-D",
+    "defectLabel": "Minimum overnights",
+    "paragraphs": [
+      "If you ever wondered why family court feels less like a hall of justice and more like a rigged casino where the house always wins and Dad leaves in a barrel, stop blaming \"bad judges\" and look at the federal invoice.",
+      "In 1975, Congress wanted to cut welfare spending. Their solution was so brilliantly shortsighted it accidentally turned fatherhood into a state revenue stream.",
+      "## 1. Put a bounty on child support.",
+      "To recoup welfare costs, Congress passed **Title IV-D of the Social Security Act**. The deal was simple: the federal government reimburses states for **66%** of their child support enforcement costs, *plus* hands out performance-based incentive bonuses tied to how much money they collect.",
+      "## 2. Shrink Dad’s overnights.",
+      "Once states realized child support was a federally subsidized cash cow, the math got ugly fast. In most states, child support orders are tied directly to overnight parenting time. Give a father 50/50 custody, and the payment drops. Stick him with \"every other weekend,\" and the monthly order—and the state’s collection numbers—skyrocket.",
+      "## 3. Hand out a loaded weapon.",
+      "By defaulting to minimum overnights for fathers, the state handed every mother considering divorce a massive financial and legal weapon. Why share custody peacefully when the system rewards you with primary control, a tax-free monthly check, and total leverage over your ex?",
+      "## 4. Feed the conflict engine.",
+      "Nothing makes a divorce attorney smile like a fight over overnights. Turning parenting time into a financial tug-of-war built a multi-billion-dollar family law industry fueled by billable hours, endless motions, and manufactured conflict.",
+      "The lawyers buy lake houses. The states cash their federal matching checks. Millions of kids lose their fathers. *Oops.*",
+      "Congress tried to save a buck on welfare and accidentally turned the American family into a billing code."
+    ],
+    "sources": [
+      {
+        "title": "The 1975 Bounty",
+        "url": "https://www.govinfo.gov/content/pkg/GOVPUB-HE24-PURL-gpo65614/pdf/GOVPUB-HE24-PURL-gpo65614.pdf#page=29",
+        "note": "Title IV-D of the Social Security Act (Public Law 93-647), establishing the federal-state child support enforcement program to offset AFDC/TANF costs."
+      },
+      {
+        "title": "The 66% Match & Bonuses",
+        "url": "https://www.law.cornell.edu/uscode/text/42/655",
+        "links": [
+          {
+            "title": "45 CFR § 301.1 applicable matching rate",
+            "url": "https://www.law.cornell.edu/cfr/text/45/301.1"
+          }
+        ],
+        "note": "42 U.S.C. § 655 and 45 CFR Part 305 authorize 66% federal reimbursement of state administrative costs plus performance-based federal incentive payments."
+      },
+      {
+        "title": "The Collection Machine",
+        "url": "https://www.acf.hhs.gov/sites/default/files/documents/ocse/2023_infographic_national.pdf#page=1",
+        "note": "HHS Office of Child Support Services annual reports document more than $30 billion collected annually nationwide, with funds retained directly by states and the federal government to offset public assistance."
+      },
+      {
+        "title": "The Overnight Formula",
+        "url": "https://rules.incourts.gov/Content/child-support/guideline6/current.htm",
+        "note": "State child support guidelines using Income Shares models adjust monthly transfer orders based on the non-custodial parent’s court-ordered overnight count."
+      }
+    ]
+  },
+  {
+    "section": "classroom",
+    "image": "single-file.webp",
+    "alt": "An office worker grips a steering wheel at a school desk in a line of commuters.",
+    "chain": "11",
+    "preview": false,
+    "commentary": true,
+    "receiptsTitle": "THE RECEIPTS",
+    "slug": "single-file",
+    "leadTeaser": "The bell rang in 1913. You’re still sitting at your desk.",
+    "headline": "Industrialists Built Public Schools to Teach You to Walk in Single File—So You Could Finance a $48,000 Car and Sit in Traffic",
+    "highlight": "$48,000",
+    "cause": "Industrialist-Backed Factory Schools",
+    "defect": "72-Month Auto Loans, Traffic & Parking-Lot Hell",
+    "paragraphs": [
+      "If you ever wondered why your soul leaves your body at 5:15 PM on a Tuesday, staring at the bumper of a Nissan Altima while making a $740 monthly payment, don’t blame your attitude. Blame your training.",
+      "We spent a century perfecting a closed loop of pure misery: industrialists shaped public schools to break kids into obedient assembly-line workers, then sold those workers cars, then paved the entire country into a parking lot so they could sit in gridlock until they die.",
+      "## 1. Walk in single file and shut up.",
+      "In the early 1900s, industrial titans like Henry Ford, John D. Rockefeller, and Andrew Carnegie had a problem: factories were booming, and independent thinkers make terrible assembly-line workers. Rockefeller’s General Education Board poured millions into standardizing American schooling, while education architects like Ellwood Cubberley openly called schools \"factories\" for shaping raw kids into standardized labor. The curriculum? Walk in single file. Sit still. Raise your hand to pee. Move when the bell rings. Conform, or get punished.",
+      "## 2. Build the car, then make it mandatory.",
+      "Thirteen years of bell-ringing misery worked like a charm. Compliant graduates poured into factories and built millions of cars. To make sure you *had* to buy one, GM, Firestone, and Standard Oil helped buy up and scrap American streetcars (earning a laughable $5,000 antitrust fine in 1949), and Congress poured highways straight through every walkable town.",
+      "## 3. Turn the country into a giant parking lot.",
+      "Once everyone was forced behind a wheel, city planners passed minimum parking mandates—forcing every strip mall and apartment to surround itself with acres of dead asphalt. America now has roughly **2 billion parking spaces** for 280 million cars. You can’t even walk from Target to the Wendy’s next door without risking your life across six lanes of concrete.",
+      "## 4. Enjoy your cage.",
+      "Now you spend 40 hours a week at a job you were trained to tolerate, just to pay off a depreciating $48,000 steel box at 8% interest, so you can sit motionless in traffic for 50+ hours a year—still waiting in single file, still waiting for the light to tell you when you’re allowed to move.",
+      "The bell rang in 1913. You’re still sitting at your desk."
+    ],
+    "sources": [
+      {
+        "title": "Industrialist Funding & Design:",
+        "url": "https://rockarch.org/resources/about-the-rockefellers/john-d-rockefeller-sr/",
+        "claim": "John D. Rockefeller’s General Education Board (founded 1902, donating $180M+ to standardize U.S. education), Henry Ford’s Trade School (1916), and Ellwood Cubberley’s *Public School Administration* (1916), which explicitly framed schools as industrial factories.",
+        "note": "The Rockefeller Archive Center reports $325 million across all levels of education from 1902 to 1965, with an emphasis on higher education. These records don’t establish a joint plan to train future car buyers.",
+        "links": [
+          {
+            "title": "Henry Ford Trade School history",
+            "url": "https://www.thehenryford.org/collections/explore/articles/back-to-school-with-the-henry-ford-trade-school"
+          },
+          {
+            "title": "Cubberley’s Public School Administration",
+            "url": "https://books.google.com/books/about/Public_School_Administration.html?id=Jw8CAAAAYAAJ"
+          }
+        ]
+      },
+      {
+        "title": "The Streetcar Coup:",
+        "url": "https://law.justia.com/cases/federal/appellate-courts/F2/186/562/162881/",
+        "claim": "*United States v. National City Lines* (1949) antitrust conviction of GM, Firestone, and Standard Oil; Federal-Aid Highway Act of 1956.",
+        "note": "The jury convicted the defendants of conspiring to monopolize sales of buses, fuel and other supplies to transit systems. It acquitted them on the broader count involving control of transit companies.",
+        "links": [
+          {
+            "title": "National Archives · Federal-Aid Highway Act of 1956",
+            "url": "https://www.archives.gov/milestone-documents/national-interstate-and-defense-highways-act"
+          }
+        ]
+      },
+      {
+        "title": "Parking-Lot Sprawl:",
+        "url": "https://www.routledge.com/High-Cost-of-FreeParking/Shoup/p/book/9780367330019",
+        "claim": "Donald Shoup’s *The High Cost of Free Parking* and urban land estimates (~1.5–2 billion U.S. parking spaces).",
+        "note": "The Berkeley study’s highest scenario assumes eight spaces per vehicle. The researchers describe that assumption as unverified. Their lowest scenario yielded 722 million spaces.",
+        "links": [
+          {
+            "title": "UC Berkeley · Four parking estimates",
+            "url": "https://escholarship.org/content/qt16r4t7p7/qt16r4t7p7.pdf#page=4"
+          }
+        ]
+      },
+      {
+        "title": "The Daily Misery:",
+        "url": "https://www.newyorkfed.org/medialibrary/interactives/householdcredit/data/pdf/hhdc_2025q4.pdf#page=2",
+        "claim": "NY Fed Household Debt Report ($1.6T+ in U.S. auto loans); INRIX Global Traffic Scorecard (40–50+ hours/year lost in traffic).",
+        "note": "The New York Fed reported $1.66 trillion in auto loan balances at the end of 2025. INRIX estimated 49 hours lost per U.S. driver in 2025. The car price, rate and payment in the story are illustrative.",
+        "links": [
+          {
+            "title": "INRIX · 2025 Global Traffic Scorecard",
+            "url": "https://inrix.com/blog/congestion-up-fatalities-down-what-the-2025-inrix-global-traffic-scorecard-reveals/"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "section": "food-pharma",
+    "image": "sugar.webp",
+    "alt": "A hand pours sugar over stacks of dollar bills.",
+    "chain": "01",
+    "preview": false,
+    "receiptsTitle": "The Receipts",
+    "slug": "sugar-research",
+    "headline": "The Sugar Lobby Paid $6,500 for a Review. Fat Had a Very Bad Year.",
+    "highlight": "$6,500",
+    "deck": "A Harvard paper, a missing disclosure and the strange legal career of chocolate milk.",
+    "cause": "1965 · Sugar Research Foundation funds a Harvard review",
+    "defect": "1967 · The paper runs without disclosing the sponsor",
+    "paragraphs": [
+      "Imagine your spouse hires two private investigators to find out who’s been screwing the neighbor. You get to pick the evidence, read the report before it goes out and leave your name off the invoice.",
+      "Congratulations. You’re ready to fund a literature review.",
+      "## A sweet little arrangement",
+      "In 1965, the Sugar Research Foundation backed a Harvard project on diet and heart disease. It paid two researchers **$6,500**, worth about **$48,900 in 2016 dollars**.",
+      "The foundation supplied papers and saw drafts. The review appeared in the *New England Journal of Medicine* in 1967. It emphasized fat and cholesterol, played down the evidence against sugar and left out the part about who picked up the check.",
+      "## Meanwhile, in the lunch line",
+      "The first federal dietary guidelines in 1980 told people to go easy on both fat and sugar. By 2012, the federal school lunch rule had produced a particularly American scene.",
+      "Plain whole milk? Out.",
+      "Fat-free chocolate milk? Come on in, you skinny little bastard.",
+      "In January 2026, a new law let schools offer whole and reduced-fat milk at lunch again.",
+      "Just imagine explaining that legislative victory to a cow.",
+      "She made the stuff right the first time."
+    ],
+    "sources": [
+      {
+        "title": "Kearns, Schmidt and Glantz, JAMA Internal Medicine",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27617709/",
+        "note": "Their 2016 analysis reconstructs Project 226, the payment, the sponsor’s role and the undisclosed funding.",
+        "update": {
+          "title": "Read the full paper and payment history",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5099084/"
+        }
+      },
+      {
+        "title": "1980 Dietary Guidelines for Americans",
+        "url": "https://www.dietaryguidelines.gov/sites/default/files/2019-05/1980%20DGA.pdf",
+        "note": "The original recommendations addressed both fat and sugar."
+      },
+      {
+        "title": "USDA’s 2012 school meal rule",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2012-01-26/pdf/2012-1010.pdf#page=8",
+        "note": "The rule allowed unflavored low-fat milk and flavored or unflavored fat-free milk."
+      },
+      {
+        "title": "Whole Milk for Healthy Kids Act",
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ69/pdf/PLAW-119publ69.pdf",
+        "note": "Signed January 14, 2026. Section 2 restored whole and reduced-fat options in the National School Lunch Program."
+      }
+    ]
+  },
+  {
+    "section": "family",
+    "image": "habitat.webp",
+    "alt": "An exhausted mother in three hats looks over at an owl and its owlet in their nest.",
+    "chain": "10",
+    "preview": false,
+    "commentary": true,
+    "receiptsTitle": "THE RECEIPTS",
+    "slug": "human-habitat",
+    "leadTeaser": "A spotted owl gets a protected habitat. Mom gets three jobs and a coffee.",
+    "headline": "Nation Spends Billions Protecting Animal Habitats, Spends 75 Years Blowing Up Its Own",
+    "highlight": "75 Years",
+    "cause": "75 Years of Flipping Household Roles",
+    "defect": "Exhausted Moms Playing Good Cop and Bad Cop Alone",
+    "paragraphs": [
+      "If a biologist removes the males from a wolf pack or disrupts a bird’s nesting roles, the entire scientific community loses its mind. We immediately pass federal laws and throw billions of dollars at the problem because everyone agrees on one basic rule: **mess with nature, and shit gets fucked up.**",
+      "Unless, of course, the species is human. Then we just wing it and act surprised when the house catches fire.",
+      "## 1. Protect the wildlife.",
+      "Every year, the U.S. spends billions of taxpayer dollars on conservation, wildlife agencies, and habitat restoration. Why? Because we fully understand that animals have biological roles evolved over thousands of years, and if you scramble their environment, the whole ecosystem collapses.",
+      "## 2. Blow up the living room.",
+      "Meanwhile, we spent the last 75 years running a massive, unapproved lab experiment on our own habitat. We told women they don’t need a man, flipped traditional household roles upside down, and treated the two-parent division of labor like an outdated software bug—shrugging *\"eh, this will probably work out fine.\"*",
+      "## 3. The impossible hat-trick.",
+      "Spoiler: it didn't. Mothers were never designed to wear every hat in the building. Forcing one person to be the full-time breadwinner, the nurturing, coddling mom, *and* the stern, boundary-setting disciplinarian isn't empowerment—it’s a structural disaster. You can't be the soft landing and the drill sergeant at the exact same time without burning out or breaking the kid.",
+      "## 4. Blame everything except the blueprint.",
+      "Now maternal burnout is at an all-time high, kids are medicated and anxious, and nobody can figure out why an entire generation lacks basic discipline.",
+      "We spend billions making sure a spotted owl has the exact right tree branch to raise its young, while telling human mothers to do the job of two people in a broken habitat and smile about it. Nature isn't impressed."
+    ],
+    "sources": [
+      {
+        "title": "Protecting Nature:",
+        "claim": "Federal and state wildlife conservation budgets (U.S. Fish & Wildlife Service, Interior Dept., and state agencies) total billions annually to prevent ecological and behavioral disruption.",
+        "url": "https://www.fws.gov/press-release/2025-01/over-13-billion-support-fish-and-wildlife-conservation-and-outdoor-access",
+        "links": [
+          {
+            "title": "Fish & Wildlife Service conservation funding, 2026",
+            "url": "https://www.fws.gov/press-release/2026-02/service-provides-over-12-billion-support-fish-and-wildlife-conservation-and"
+          }
+        ]
+      },
+      {
+        "title": "The Habitat Shift:",
+        "claim": "U.S. Census Bureau historical data showing children living in father-absent / single-mother households surging from ~8% in 1960 to nearly a quarter of all U.S. children today.",
+        "url": "https://www.census.gov/library/stories/2017/08/majority-of-children-live-with-two-parents.html",
+        "links": [
+          {
+            "title": "Census living arrangements through 2025",
+            "url": "https://www.census.gov/content/dam/Census/library/visualizations/time-series/demo/families-and-households/ch-1.pdf"
+          }
+        ]
+      },
+      {
+        "title": "The Fallout:",
+        "claim": "Pew Research Center data on soaring parental burnout among solo mothers, alongside decades of CDC and sociological data linking father-absent homes to higher rates of behavioral and emotional issues.",
+        "url": "https://www.pewresearch.org/social-trends/2023/01/24/parenting-in-america-today/",
+        "links": [
+          {
+            "title": "CDC family structure and child health survey, 2001–2007",
+            "url": "https://stacks.cdc.gov/view/cdc/6031"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "section": "local",
+    "image": "traffic.webp",
+    "alt": "A vintage car above a highway packed with traffic.",
+    "chain": "05",
+    "preview": false,
+    "receiptsTitle": "The Receipts",
+    "slug": "assembly-line",
+    "headline": "Henry Ford Built a Car in 90 Minutes. You’re Paying $767 a Month to Sit Still.",
+    "highlight": "$767",
+    "deck": "A century of automotive innovation has given us heated seats, adaptive cruise control and the ability to watch a pedestrian beat us to Chipotle.",
+    "cause": "1913 · Ford’s moving assembly line",
+    "defect": "$1.66 trillion in U.S. auto loan balances at the end of 2025",
+    "defectLabel": "$1.66 trillion",
+    "paragraphs": [
+      "The light turns green. The Honda Odyssey in front of you doesn’t move. By the fourth second, you’ve developed some fairly extreme views on who should be allowed to reproduce.",
+      "Take a breath. You have nowhere to be. The guy in the Odyssey is going to the same damn office park.",
+      "## We got the moving part backward",
+      "In 1913, Ford put the moving assembly line to work at Highland Park. The car came to the workers. Eventually, they could build a Model T in **90 minutes**.",
+      "Today the workers come to the car. Every morning, in the dark, carrying a travel mug and a little Tupperware coffin full of leftover chicken.",
+      "In the last quarter of 2025, Experian put the average monthly payment on a new vehicle loan at **$767**. Keep that up for a year and you’ve spent **$9,204** before gas, insurance or the mysterious orange light shaped like a submarine.",
+      "## The annual performance review",
+      "By year’s end, Americans owed **$1.66 trillion** on auto loans.",
+      "Consider what your car actually did today. It took you to work, sat outside for eight hours and took you home. You did the same commute, worked the entire shift and still had to pay the son of a bitch.",
+      "The light’s green again.",
+      "That was you this time."
+    ],
+    "sources": [
+      {
+        "title": "Ford’s history of the moving assembly line",
+        "url": "https://corporate.ford.com/articles/history/moving-assembly-line/",
+        "note": "Ford dates the Highland Park change to 1913 and describes the 90-minute Model T build."
+      },
+      {
+        "title": "Experian’s Q4 2025 auto finance report",
+        "url": "https://www.experian.com/blogs/insights/adapting-to-change-subprime-borrowers-re-entered-the-market-in-q4-2025/",
+        "note": "The new-vehicle loan payment averaged $767. Twelve payments at that rate total $9,204."
+      },
+      {
+        "title": "New York Fed household debt report",
+        "url": "https://www.newyorkfed.org/medialibrary/interactives/householdcredit/data/pdf/hhdc_2025q4.pdf#page=2",
+        "note": "Page 2 gives the national auto loan balance at the end of 2025."
+      }
+    ]
+  },
+  {
+    "section": "family",
+    "image": "court.webp",
+    "alt": "A judge’s gavel over stacks of money.",
+    "chain": "02",
+    "preview": false,
+    "receiptsTitle": "The Receipts",
+    "slug": "child-support",
+    "seriesPart": 1,
+    "headline": "Indiana Family Court Math Discovers the Cost of Dinner on Night 52",
+    "highlight": "Night 52",
+    "deck": "On the 51st overnight, the kid apparently photosynthesizes.",
+    "cause": "Indiana ties a standard support credit to annual overnights",
+    "defect": "One more night changes both numbers in the table",
+    "paragraphs": [
+      "Here’s a fun activity for two people who couldn’t agree on a thermostat. Give them a calendar, a financial incentive and a child who occasionally throws up at midnight.",
+      "Indiana’s child support guidelines contain a parenting time table. Find the row for **1 to 51 overnights** a year. Both figures are **0.000**.",
+      "Now go down one row. At **52 to 55 overnights**, the figures become 0.063 and 0.011.",
+      "Somewhere between Sunday dinner and Monday breakfast, the state has detected a grocery bill.",
+      "## Please retain the vomit receipt",
+      "The table helps calculate a credit for parenting expenses. The court can account for circumstances like long-distance parenting or an infant’s schedule. And the guideline specifically rules out putting a kid in a bed just to collect the credit.",
+      "Good. Anybody running a bed-and-breakfast scam out of a twin bed with Paw Patrol sheets deserves the audit.",
+      "But picture Dad cooking dinner, drilling spelling words and washing a Little League uniform at 10 p.m. The kid heads home before bed. Dad has done the whole evening shift and clocked zero overnights.",
+      "Got a problem with the schedule? Indiana says the prosecutor’s child support office can’t handle parenting-time disputes.",
+      "Of course. The department that needs to know exactly how often you see your kid would like you to stop calling about how often you see your kid."
+    ],
+    "sources": [
+      {
+        "title": "Indiana Child Support Guideline 6",
+        "url": "https://rules.incourts.gov/Content/child-support/guideline6/current.htm",
+        "note": "Table PT lists the overnight ranges and both factors. The commentary covers actual care, distance and younger children. The factors are inputs to a worksheet."
+      },
+      {
+        "title": "Indiana Department of Child Services",
+        "url": "https://www.in.gov/dcs/child-support/about-us/",
+        "note": "The county prosecutor’s support office handles support matters. Custody and parenting-time disputes fall outside its role."
+      }
+    ]
+  },
+  {
+    "section": "local",
+    "image": "house.webp",
+    "alt": "A suburban house wrapped in an enormous receipt.",
+    "chain": "03",
+    "preview": false,
+    "receiptsTitle": "The Receipts",
+    "slug": "housing-costs",
+    "headline": "New York Finds Room for Two Cars Where You Were Hoping to Live",
+    "deck": "At $67,500 per underground space, the Corolla has a better real estate agent than you do.",
+    "highlight": "Two Cars",
+    "cause": "Off-street parking requirements for new housing",
+    "defect": "A pair of parking spaces takes up nearly a studio apartment",
+    "paragraphs": [
+      "Congratulations on your new place. It’s dry, it’s close to the subway and it has a private entrance that opens when you press a little button.",
+      "Unfortunately, the lease requires you to be a Honda.",
+      "## A charming two-car with exposed concrete",
+      "In its pitch to change parking rules, New York City’s planning department estimated that an underground parking space cost **$67,500** to build on average. Two spots occupied nearly as much space as a studio apartment.",
+      "That’s **$135,000** to tuck in a pair of cars. Neither one has a job. One of them has been leaking steadily since March.",
+      "The expensive part was the mandate. In places where the zoning rules required spaces, a builder could have a building full of subway riders and still need to figure out where to put their imaginary Subarus.",
+      "## The tenant finally gets a break",
+      "New York rolled back parking requirements in three tiers. In the covered Inner Transit Zone districts, new apartments created after December 5, 2024, can go up without mandatory parking.",
+      "Developers can still build a garage. They just have to decide whether somebody actually wants one.",
+      "It’s a radical approach to housing. Next they’ll ask the people who live upstairs if they want a fucking window."
+    ],
+    "sources": [
+      {
+        "title": "NYC Planning’s parking cost estimates",
+        "url": "https://www.nyc.gov/assets/planning/download/pdf/plans-studies/city-of-yes/housing-opportunity/housing-opportunity-guide-parking.pdf",
+        "note": "The city compares two spaces with a studio and estimates average underground construction at $67,500 per space. The $135,000 figure doubles that estimate."
+      },
+      {
+        "title": "New York City Zoning Resolution ` 25-211",
+        "url": "https://zoningresolution.planning.nyc.gov/article-ii/chapter-5/25-211",
+        "note": "The new rule depends on location and creation date. Existing units have separate provisions.",
+        "update": {
+          "title": "City Planning’s three-zone explanation",
+          "url": "https://www.nyc.gov/assets/planning/downloads/pdf/our-work/plans/citywide/city-of-yes-housing-opportunity/applicability-maps/mncd02.pdf#page=35"
+        }
+      }
+    ]
+  },
+  {
+    "section": "classroom",
+    "image": "school.webp",
+    "alt": "An American school bus in a newsprint collage.",
+    "chain": "04",
+    "preview": false,
+    "receiptsTitle": "The Receipts",
+    "slug": "school-spending",
+    "headline": "Schools Spend $17,619 per Pupil. Can Somebody Read the Report Card?",
+    "highlight": "$17,619",
+    "deck": "The money is easy to count. For the reading results, you’ll want a quiet room and the good bourbon.",
+    "cause": "2024 · School operating costs rise 6.6% per pupil",
+    "defect": "40% of fourth graders score below NAEP Basic in reading",
+    "paragraphs": [
+      "Dear Parent,",
+      "Your school system is bringing home two papers today. Please sign both and return them in the folder your child has been using to transport half a banana since September.",
+      "## The first paper is from accounting",
+      "In fiscal 2024, U.S. public schools averaged **$17,619 per pupil** in current spending. That’s up 6.6% from $16,526 the year before, in dollars unadjusted for inflation.",
+      "That figure covers the operation of a school. Nobody handed your kid’s teacher seventeen grand and told her to go absolutely apeshit at Scholastic.",
+      "## The second paper was at the bottom of the backpack",
+      "On the 2024 national reading assessment, **40% of fourth graders** scored below NAEP Basic. Only 31% reached NAEP Proficient or higher.",
+      "Proficient is a demanding national benchmark. Calling the other 69% illiterate would be a spectacular way to fail the reading portion of this article.",
+      "The two reports measure different things. Put them on the same kitchen table and a parent still has a pretty reasonable question.",
+      "Which reading program did we buy, how do we know it works, and can somebody please answer before this banana turns to liquor?",
+      "Please initial here to confirm you understood the question."
+    ],
+    "sources": [
+      {
+        "title": "Census Bureau school finance survey",
+        "url": "https://www.census.gov/newsroom/press-releases/2026/school-system-finances.html",
+        "note": "The fiscal 2024 release compares national current spending per pupil with fiscal 2023 in nominal dollars."
+      },
+      {
+        "title": "The Nation’s Report Card, fourth-grade reading",
+        "url": "https://www.nationsreportcard.gov/reports/reading/2024/g4_8/national-trends/?grade=4",
+        "note": "National 2024 achievement levels. NAEP Proficient and a state’s grade-level standard are distinct measures."
+      }
+    ]
+  },
+  {
+    "section": "classroom",
+    "image": "teacher.webp",
+    "alt": "A teacher in dark glasses balances a pile of classroom supplies.",
+    "chain": "07",
+    "preview": false,
+    "receiptsTitle": "The Receipts",
+    "slug": "teacher-supplies",
+    "seriesPart": 2,
+    "headline": "School Hires Teacher, Discovers She Comes With a Credit Card",
+    "deck": "The most dependable source of classroom funding may be standing in the checkout line at Target, quietly losing her mind.",
+    "cause": "Teachers need supplies for their classrooms",
+    "defect": "94% reported unreimbursed purchases in 2014–15",
+    "paragraphs": [
+      "Every August, a woman pushes a cart containing 36 glue sticks, four boxes of tissues and enough disinfecting wipes to clean up after a bachelor party in a rented pontoon boat.",
+      "The cashier asks if she’s getting ready for back-to-school.",
+      "She’s getting ready for work.",
+      "## Meet the district’s smallest bank",
+      "In a federal survey covering the 2014–15 school year, **94% of public school teachers** said they spent their own money on classroom supplies without reimbursement. Among those who did, the average was **$478**.",
+      "Picture the guy who runs the forklift at a distribution center. On his way home, the boss asks him to pick up a pallet of shrink wrap. Just put it on your Discover card, bud. The warehouse has a wish list.",
+      "That guy would find a new job before the forklift stopped beeping.",
+      "## Who picked up the tab?",
+      "In 2020–21, women made up 77% of public school teachers and **89% of elementary teachers**. Go looking for the person quietly subsidizing your first grader’s education and the odds are pretty good she’s in aisle six.",
+      "The cashier asks if she’d like to round up for local schools.",
+      "Ma’am. Read the cart."
+    ],
+    "sources": [
+      {
+        "title": "NCES corrected classroom spending table",
+        "url": "https://nces.ed.gov/pubs2018/2018097rev_errata.pdf",
+        "note": "For school year 2014–15, the corrected national row gives 94% and a mean of $478 among teachers who spent their own money."
+      },
+      {
+        "title": "NCES teacher demographics",
+        "url": "https://nces.ed.gov/programs/coe/pdf/2023/clr_508.pdf",
+        "note": "The separate 2020–21 survey reports the share of women among all public school teachers and at the elementary level."
+      }
+    ]
+  },
+  {
+    "section": "classroom",
+    "image": "recess.webp",
+    "alt": "An oversized whistle beside an empty playground swing.",
+    "chain": "08",
+    "preview": false,
+    "receiptsTitle": "The Receipts",
+    "slug": "recess-law",
+    "seriesPart": 3,
+    "headline": "Florida Writes a Law Telling Children Exactly How Long to Be Spontaneous",
+    "deck": "The state has set aside 20 consecutive minutes for unstructured fun. Please have your imagination warmed up before the bell.",
+    "cause": "The school day runs on a tight schedule",
+    "defect": "Free play gets a legally protected time slot",
+    "paragraphs": [
+      "Give a seven-year-old a stick and an empty field. By lunch he’s got a horse, a sword and a pending boundary dispute with a neighboring kingdom.",
+      "Give the same field to a group of adults and by lunch you’ll have a subcommittee, a liability waiver and a preliminary estimate of how much it’ll cost to remove the stick.",
+      "## The great outdoor compromise",
+      "Florida’s 2025 education code gives district school boards a very specific assignment. For kindergarten through fifth grade, provide at least **100 minutes** of supervised, unstructured recess a week, with at least **20 consecutive minutes** each day. Charter schools are exempt from that requirement.",
+      "Consecutive is doing heroic work in that sentence. Without it you can practically hear somebody in a meeting asking if the walk to the bathroom counts.",
+      "The CDC lists better attention and fewer classroom disruptions among the benefits of recess.",
+      "Somewhere, a teacher has known this since the afternoon she watched a little boy unscrew his desk with a dime.",
+      "## A modest workplace proposal",
+      "Try the same deal at the office. At 2 p.m. everybody goes outside. No phones, no trust falls, no professional development. Just twenty minutes to kick a ball as hard as you can.",
+      "The first person to call it a wellness initiative has to go get the ball."
+    ],
+    "sources": [
+      {
+        "title": "Florida Statutes ` 1003.455(6), 2025",
+        "url": "https://www.flsenate.gov/laws/statutes/2025/1003.455",
+        "note": "The subsection spells out the weekly minimum, daily consecutive minutes, grades and charter school exception."
+      },
+      {
+        "title": "CDC on recess and classroom behavior",
+        "url": "https://www.cdc.gov/physical-activity-education/recess/",
+        "note": "The agency summarizes research on attention, concentration and classroom disruptions."
+      }
+    ]
+  },
+  {
+    "section": "fine-print",
+    "image": "speech.webp",
+    "alt": "A clipped roll of parchment in front of a college building.",
+    "chain": "09",
+    "preview": false,
+    "receiptsTitle": "The Receipts",
+    "slug": "constitution-day",
+    "seriesPart": 4,
+    "headline": "College Stops Students Handing Out the Constitution on Constitution Day",
+    "deck": "The free speech area was booked. Apparently the First Amendment should have called ahead.",
+    "cause": "2013 · A California college requires advance registration",
+    "defect": "A Constitution Day handout turns into a $50,000 settlement",
+    "paragraphs": [
+      "September 17 is Constitution Day. Schools that receive federal funds have to put on an educational program about the Constitution. In 2013, Modesto Junior College managed to teach a hell of a lesson right outside the student center.",
+      "Three students started handing out copies of the Constitution. About ten minutes later, a campus police officer told them they needed permission.",
+      "## Have you tried making an appointment?",
+      "According to the Foundation for Individual Rights in Education, which helped with the case, student Robert Van Tuinen went to the campus office and learned two things.",
+      "One, events had to be registered **five days ahead**. Two, the little patch of campus set aside for free speech was already in use.",
+      "Some poor bastard had taken the trouble to print out the very document that explained what was wrong with this arrangement, and nobody would let him pass it around.",
+      "## Tuition for the administration",
+      "Van Tuinen sued. The college changed its rules to allow expression in open areas of campus. The settlement included **$50,000** for compensation and legal expenses.",
+      "The students went to college to learn how the government works.",
+      "By the end of the semester they’d met the police, visited the permit office and hired a lawyer.",
+      "Give those kids the credits."
+    ],
+    "sources": [
+      {
+        "title": "U.S. Department of Education, Constitution Day",
+        "url": "https://fsapartners.ed.gov/sites/default/files/2026-09/ConstitutionDayDCL26.pdf",
+        "note": "The department explains the September 17 requirement for institutions receiving federal funds."
+      },
+      {
+        "title": "FIRE’s account of the Modesto case",
+        "url": "https://www.thefire.org/sites/default/files/2018/12/17163044/Abbott-v.-Pastides-Supreme-Court-Petition-for-Writ-of-Certiorari.pdf#page=179",
+        "note": "See the Modesto Junior College entry on appendix pages 130a–132a. It describes the incident, filing, policy change and settlement."
+      }
+    ]
+  },
+  {
+    "section": "family",
+    "image": "court.webp",
+    "alt": "Courthouse steps representing family court.",
+    "chain": "11",
+    "preview": false,
+    "verified": true,
+    "receiptsTitle": "The Receipts",
+    "slug": "divorce-gone-normal",
+    "headline": "California Went No-Fault in 1969. Weekly Worship Attenders: 51% Called Divorce Morally Acceptable in Gallup's Pooled 2015-2017 Data",
+    "highlight": "51%",
+    "deck": "Gallup's pooled data show weekly worship attenders first majority-calling divorce morally acceptable in 2015-2017, decades after California's 1969 no-fault law — sequencing, not proof, for attitudes, alongside Friedberg's estimate that the rate would have been about 6% lower without the switch.",
+    "cause": "1969 · California makes divorce unilateral (no-fault)",
+    "defect": "2015-2017 · Weekly worship attenders majority-call divorce morally acceptable (Gallup pooled)",
+    "paragraphs": [
+      "California stopped requiring proof of spousal wrongdoing. Decades later, Gallup's pooled data found weekly worship attenders majority-calling divorce morally acceptable. Sequence — not causation for attitudes.",
+      "## The law changed first",
+      "Pre-1969 California required mutual agreement and fault: abandonment, cruelty, incurable mental illness, or adultery. Reagan signed the Family Law Act in 1969, making California the first no-fault state, grounded in irreconcilable differences.",
+      "Most states switched in 1970–1985. Friedberg estimated the rate would have been **6% lower** without the switch — **17%** of the 1968–1988 increase. Peak: **5.3 per 1,000** in 1979 and 1981; then **4.7** in 1989–1990, **11% lower**.",
+      "## Then the pews caught up",
+      "The Catechism (§§2383–2384) calls divorce a grave offense, tolerated civilly only as the sole way to ensure rights, children's care, or inheritance. Gallup's pooled 'very religious' weekly attenders moved from **43%** morally acceptable (2001–2004) to **51%** (2015–2017), a first majority. Catholics hit **73%** pooled 2015–2017; Protestants/other non-Catholic Christians, **64%**.",
+      "Pew's separate Mar. 24–30, 2025 survey (different instrument) found Christians **29%** morally wrong, **28%** acceptable, **41%** not a moral issue. Pew's Oct. 17, 2019 report: Christians down **12 points** to **65%** in a decade; unaffiliated **17%→26%** from 2009; monthly-plus attenders **52%→45%** from 2009.",
+      "## What kept falling",
+      "Marriage kept falling: **10.6 per 1,000** (1980–82) to **6.5** (2018), lowest of 1900–2018. Pew's Dec. 17, 2015 report: two-parent childhood **87%** in 1960, **69%** “today” in that report; one-parent homes **9%→26%**; both parents in first marriages **73%→46%**.",
+      "Stevenson and Wolfers' awkward receipt: unilateral states saw **8–16%** lower female suicide, roughly **30%** lower domestic violence (both sexes), and **10%** lower female partner murders. Easier exit helped some trapped people leave violent marriages.",
+      "California changed divorce in 1969. Gallup's pooled 2015–2017 majority arrived decades later. First the statute, then the survey — chronology doing the talking."
+    ],
+    "sources": [
+      {
+        "title": "California Assembly Judiciary Committee, AB 1236 analysis (2005)",
+        "url": "http://www.leginfo.ca.gov/pub/05-06/bill/asm/ab_1201-1250/ab_1236_cfa_20050425_134115_asm_comm.html",
+        "note": "pp. 4–5, Existing Law §2310 — Reagan signed the Family Law Act in 1969; California was the first no-fault state, with irreconcilable differences as a ground."
+      },
+      {
+        "title": "Ciacci et al., PLOS ONE 2023 (PMC10599560)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10599560",
+        "note": "Introduction — pre-1969 mutual-agreement divorce with fault grounds of abandonment, cruelty, incurable mental illness, and adultery; proving wrongdoing was required."
+      },
+      {
+        "title": "Friedberg, NBER Working Paper 6398 (1998)",
+        "url": "https://www.nber.org/papers/w6398",
+        "note": "Abstract — most states switched 1970–1985; his estimate is that the divorce rate would have been about 6% lower absent the switch, 17% of the 1968–1988 increase."
+      },
+      {
+        "title": "CDC Advance Report, 1989–1990",
+        "url": "https://www.cdc.gov/nchs/products/mvsr/mvsr43_9s.htm",
+        "note": "Peak 5.3 per 1,000 in 1979 and 1981; 4.7 in 1989 and 1990, 11% lower."
+      },
+      {
+        "title": "Gallup, July 7, 2017 — divorce moral acceptability",
+        "url": "https://news.gallup.com/poll/213677/divorce-rate-dips-moral-acceptability-hits-new-high.aspx",
+        "note": "\"Very religious\" = attend church/some worship at least weekly; morally acceptable 43% pooled 2001–2004 → 51% pooled 2015–2017 (first majority); Catholics 73% pooled 2015–2017 despite official position; Protestants/other non-Catholic Christians 64% pooled 2015–2017."
+      },
+      {
+        "title": "Gallup national moral acceptability trend; May 2025 update",
+        "url": "https://news.gallup.com/poll/692801/adultery-cloning-seen-immoral-behaviors.aspx",
+        "note": "Nationally 59% in 2001 (first ask) → 73% in May 2017; 75% in May 2025 (2025 link). Do not trend with Pew."
+      },
+      {
+        "title": "Pew Research Center survey, Mar. 24–30, 2025 — detailed tables (separate instrument)",
+        "url": "https://www.pewresearch.org/religion/2026/03/19/appendix-detailed-tables-us-morality",
+        "note": "Christians on divorce: 29% morally wrong / 28% morally acceptable / 41% not a moral issue. Separate Pew instrument — do not trend with Gallup."
+      },
+      {
+        "title": "Pew Research Center, Oct. 17, 2019 — decline of Christianity",
+        "url": "https://www.pewresearch.org/religion/2019/10/17/in-u-s-decline-of-christianity-continues-at-rapid-pace/",
+        "note": "Christians 65%, down 12 points in a decade; unaffiliated 26% vs. 17% in 2009; monthly-or-more attenders 52% (2009) → 45%."
+      },
+      {
+        "title": "CDC marriage rates",
+        "url": "https://www.cdc.gov/nchs/data/hestat/marriage_rate_2018/marriage_rate_2018.htm",
+        "note": "10.6 per 1,000 in 1980–82 → 6.5 in 2018, lowest of 1900–2018."
+      },
+      {
+        "title": "Pew Research Center, Dec. 17, 2015 — The American Family Today",
+        "url": "https://www.pewresearch.org/social-trends/2015/12/17/1-the-american-family-today/",
+        "note": "Children in two-parent homes 87% (1960) → 69% \"today\" in report; one-parent 9% → 26%; both parents in first marriage 73% (1960) → 46% \"today\" in report. Do not label \"2014\"."
+      },
+      {
+        "title": "Stevenson & Wolfers, QJE 2006 abstract",
+        "url": "https://ideas.repec.org/a/oup/qjecon/v121y2006i1p267-288..html",
+        "note": "Unilateral states: 8–16% decline in female suicide, roughly 30% decline in domestic violence for both sexes, 10% decline in females murdered by partners."
+      },
+      {
+        "title": "Vatican Catechism §§2383–2384",
+        "url": "https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_6/iv_offenses_against_the_dignity_of_marriage.html",
+        "note": "Divorce called a grave offense; civil divorce tolerated only if it is the only possible way of ensuring certain legal rights, care of children, or protection of inheritance."
+      }
+    ]
+  }
+]

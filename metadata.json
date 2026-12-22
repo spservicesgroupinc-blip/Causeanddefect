@@ -1,0 +1,8 @@
+{
+  "name": "RR Cause \u0026 Defect",
+  "description": "Mobile-first investigative publication featuring section pages, article source receipts, search, local bookmarks, offline reading, and generated social cards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
